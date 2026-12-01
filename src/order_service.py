@@ -6,7 +6,7 @@ def calculate_order_total(price, quantity, discount=0):
     if price < 0:
         raise ValueError("Price cannot be negative")
 
-    if quantity <= 0:
+    if quantity < 0:
         raise ValueError("Quantity must be positive")
 
     if discount < 0 or discount > 100:
